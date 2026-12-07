@@ -38,11 +38,11 @@ The following applications are built entirely upon this patented scheduling algo
 ![Aegis on Google Play](docs/01.png)
 
 ### 2. HarmonyOS NEXT Edition (Huawei AppGallery)
-**Fanxing Offline Voice (纯血鸿蒙版)**
+**Fanxing Buyu Input Method**
 * [Download on Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=com.fanxing.voice&channelId=SHARE&source=appshare)
 ![Fanxing on HarmonyOS](docs/02.png)
 
-> **🚧 Future Roadmap:** We are currently in active development for the **Apple (iOS)** and **Desktop (PC/Mac)** environments. These versions will be launched in the near future, bringing the same offline architecture to all major platforms.
+> **🚧 Future Roadmap:** The **Apple (iOS)** build is in development. The architecture currently ships natively on Android and HarmonyOS NEXT.
 
 ---
 
